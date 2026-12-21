@@ -12,8 +12,8 @@ if %errorlevel% neq 0 (
 echo Running with Administrator privileges...
 
 set "PowerShellExe=%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe"
-set "ScriptPath=%~dp0relocate-nvidia-shader-cache-wrapper.ps1"
-set "ConfigPath=%~dp0relocate-nvidia-shader-cache-wrapper.conf"
+set "ScriptPath=%~dp0relocate-nvidia-shader-cache.ps1"
+set "ConfigPath=%~dp0relocate-nvidia-shader-cache.conf"
 
 set "DXCACHE="
 set "GLCACHE="
